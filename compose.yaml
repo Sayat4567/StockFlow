@@ -1,0 +1,9 @@
+services:
+  stockflow:
+    build: .
+    ports:
+      - "127.0.0.1:5050:5050"
+    volumes:
+      - stockflow_data:/data
+volumes:
+  stockflow_data:
